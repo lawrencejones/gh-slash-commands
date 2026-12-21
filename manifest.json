@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "GitHub slash command autocomplete",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Autocompletes the /commands that a repository's GitHub Actions workflows respond to, in PR and issue comment boxes.",
   "permissions": ["storage"],
   "host_permissions": ["https://github.com/*", "https://api.github.com/*"],
